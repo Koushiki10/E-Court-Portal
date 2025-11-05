@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Court Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>⚖️ E-Court Portal</h1>
+    <p>Judiciary Information System</p>
+  </header>
+
+  <main>
+    <section id="add-case">
+      <h2>Register a New Case</h2>
+      <input type="text" id="caseNumber" placeholder="Case Number" required />
+      <input type="text" id="caseTitle" placeholder="Case Title" required />
+      <input type="text" id="petitioner" placeholder="Petitioner Name" required />
+      <input type="text" id="respondent" placeholder="Respondent Name" required />
+      <input type="date" id="hearingDate" required />
+      <button onclick="addCase()">Add Case</button>
+    </section>
+
+    <section id="search">
+      <h2>Search Case</h2>
+      <input type="text" id="searchBox" placeholder="Search by Case Title..." onkeyup="searchCase()" />
+    </section>
+
+    <section id="case-list">
+      <h2>Registered Cases</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Case No.</th>
+            <th>Title</th>
+            <th>Petitioner</th>
+            <th>Respondent</th>
+            <th>Hearing Date</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="caseTableBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 E-Court Portal | Developed by Koushiki Chakraborty</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
